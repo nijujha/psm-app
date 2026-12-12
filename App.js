@@ -62,6 +62,20 @@ export default function App() {
         </View>
         {me && <Text style={s.barLink}>{me.role === 'personal' ? (me.features.plan === 'plus' ? 'Plus' : 'Free') : me.org?.name}</Text>}
       </View>
+<TouchableOpacity onPress={() => nav('VoiceChat')} style={{ backgroundColor: '#FFFFFF', borderRadius: 16, padding: 18, marginBottom: 12, elevation: 5 }}>
+  <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#111' }}>🎙️ Voice Chat</Text>
+  <Text style={{ fontSize: 13, color: '#666' }}>Customer se Premium Voice pe baat karo</Text>
+</TouchableOpacity>
+
+<TouchableOpacity onPress={() => nav('CRM')} style={{ backgroundColor: '#6C5CE7', borderRadius: 16, padding: 18, marginBottom: 12, elevation: 5 }}>
+  <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#FFF' }}>📋 CRM Sheet</Text>
+  <Text style={{ fontSize: 13, color: '#E0E7FF' }}>Naam, Number, Paisa - Sab Premium Hisaab</Text>
+</TouchableOpacity>
+
+<TouchableOpacity onPress={() => nav('Owner')} style={{ backgroundColor: '#0F172A', borderRadius: 16, padding: 18, marginBottom: 12, elevation: 5 }}>
+  <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#FFD700' }}>👑 Owner Options</Text>
+  <Text style={{ fontSize: 13, color: '#FFF' }}>Saare Owner Options Yahan Hai</Text>
+</TouchableOpacity>
       {me && isDemo() && (
         <View style={{ backgroundColor: C.gold, paddingVertical: 8, paddingHorizontal: 14, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
           <Text style={{ color: C.ink, fontWeight: '700', flex: 1, fontSize: 12 }}>Demo mode (not saved)</Text>
