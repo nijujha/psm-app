@@ -69,6 +69,11 @@ export default function App() {
           <TouchableOpacity onPress={goSignIn} style={{ backgroundColor: C.ink, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 8 }}><Text style={{ color: '#fff', fontWeight: '700', fontSize: 12 }}>Sign in</Text></TouchableOpacity>
         </View>
       )}
+{me && (
+  <TouchableOpacity onPress={() => setShowAdmin(true)} style={{ backgroundColor: C.gold, paddingHorizontal: 10, paddingVertical: 8, borderRadius: 10 }}>
+    <Text style={{ color: C.ink, fontWeight: '700', fontSize: 12 }}>Admin</Text>
+  </TouchableOpacity>
+)}
       {booting ? null : !me ? <Auth onDone={signedIn} onDemo={enterDemo} initial={authMode} /> : me.role === 'personal'
         ? <Personal me={me} refresh={refresh} onSignOut={signOut} />
         : <Business me={me} refresh={refresh} onSignOut={signOut} />}
