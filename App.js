@@ -14,6 +14,7 @@ export default function App() {
   const [me, setMe] = useState(null);
   const [booting, setBooting] = useState(true);
   const [authMode, setAuthMode] = useState('start');
+  const [showAdmin, setShowAdmin] = useState(false);
 
   const refresh = useCallback(async () => {
     const p = await api('/me');
@@ -43,7 +44,11 @@ export default function App() {
   const enterDemo = async (kind) => { startDemo(kind); await refresh(); };
   const switchRole = () => { exitDemo(); setMe(null); setAuthMode('demo'); };
   const goSignIn = () => { exitDemo(); setMe(null); setAuthMode('signin'); };
+  if (showAdmin) {
+  return <AdminPanel goBack={() => setShowAdmin(false)} />;
+}
 
+  
   return (
     <SafeAreaView style={s.root}>
       <StatusBar barStyle="light-content" backgroundColor={C.ink} />
