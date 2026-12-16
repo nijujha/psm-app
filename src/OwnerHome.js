@@ -38,7 +38,7 @@ export default function OwnerHome({ name, onOpenAdmin, onAddManager, onAddWorker
       </View>
 
       <TouchableOpacity style={styles.button} onPress={onAddManager}>
-        <Text style={styles.buttonText}>Add Manager</Text>
+          <Text style={[styles.buttonText, { color: '#000' }]}>+ Add Manager</Text>
       </TouchableOpacity>
       <TouchableOpacity style={styles.button2} onPress={onAddWorker}>
         <Text style={styles.buttonText}>Add Worker</Text>
@@ -48,25 +48,25 @@ export default function OwnerHome({ name, onOpenAdmin, onAddManager, onAddWorker
 }
 
 const styles = StyleSheet.create({
-  page: { flex: 1, backgroundColor: '#EAF4FF', padding: 16 },
-  header: { backgroundColor: '#0A1F44', borderRadius: 18, padding: 18, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  logo: { color: '#FFFFFF', fontSize: 26, fontWeight: 'bold' },
-  welcome: { color: '#BFE3FF', marginTop: 4 },
-  adminBtn: { backgroundColor: '#29B6F6', borderRadius: 12, paddingHorizontal: 12, paddingVertical: 9 },
-  adminText: { color: '#FFFFFF', fontWeight: 'bold' },
-  targetCard: { backgroundColor: '#FFFFFF', borderRadius: 18, padding: 18, marginTop: 16 },
-  label: { color: '#5A6B84' },
-  target: { color: '#0A1F44', fontSize: 32, fontWeight: 'bold', marginVertical: 8 },
-  barBg: { height: 10, backgroundColor: '#D6ECFF', borderRadius: 10 },
-  barFill: { height: 10, width: '35%', backgroundColor: '#29B6F6', borderRadius: 10 },
-  small: { color: '#5A6B84', marginTop: 8 },
+  page: { flex: 1, backgroundColor: '#0B0B0F', padding: 16 },
+  header: { backgroundColor: '#17171D', borderRadius: 18, padding: 18, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', borderWidth: 1, borderColor: '#2A2A33' },
+  logo: { color: '#C9A227', fontSize: 26, fontWeight: 'bold' },
+  welcome: { color: '#FFFFFF', marginTop: 4 },
+  adminBtn: { backgroundColor: '#C9A227', borderRadius: 12, paddingHorizontal: 12, paddingVertical: 9 },
+  adminText: { color: '#000000', fontWeight: 'bold' },
+  targetCard: { backgroundColor: '#17171D', borderRadius: 18, padding: 18, marginTop: 16, borderWidth: 1, borderColor: '#2A2A33' },
+  label: { color: '#9A9AA3' },
+  target: { color: '#FFFFFF', fontSize: 32, fontWeight: 'bold', marginVertical: 8 },
+  barBg: { height: 10, backgroundColor: '#2A2A33', borderRadius: 10 },
+  barFill: { height: 10, width: '35%', backgroundColor: '#C9A227', borderRadius: 10 },
+  small: { color: '#9A9AA3', marginTop: 8 },
   row: { flexDirection: 'row', gap: 12, marginTop: 12 },
-  card: { flex: 1, backgroundColor: '#FFFFFF', borderRadius: 16, padding: 16 },
-  cardTitle: { color: '#5A6B84' },
-  cardValue: { color: '#0A1F44', fontSize: 24, fontWeight: 'bold', marginTop: 6 },
-  heading: { color: '#0A1F44', fontSize: 19, fontWeight: 'bold', marginTop: 22, marginBottom: 10 },
-  teamCard: { backgroundColor: '#FFFFFF', borderRadius: 16, padding: 16 },
-  button: { backgroundColor: '#29B6F6', borderRadius: 14, padding: 15, alignItems: 'center', marginTop: 18 },
-  button2: { backgroundColor: '#0A1F44', borderRadius: 14, padding: 15, alignItems: 'center', marginTop: 12, marginBottom: 30 },
+  card: { flex: 1, backgroundColor: '#17171D', borderRadius: 16, padding: 16, borderWidth: 1, borderColor: '#2A2A33' },
+  cardTitle: { color: '#9A9AA3' },
+  cardValue: { color: '#FFFFFF', fontSize: 24, fontWeight: 'bold', marginTop: 6 },
+  heading: { color: '#FFFFFF', fontSize: 19, fontWeight: 'bold', marginTop: 22, marginBottom: 10 },
+  teamCard: { backgroundColor: '#17171D', borderRadius: 16, padding: 16, borderWidth: 1, borderColor: '#2A2A33' },
+  button: { backgroundColor: '#C9A227', borderRadius: 14, padding: 15, alignItems: 'center', marginTop: 18 },
+  button2: { backgroundColor: '#17171D', borderRadius: 14, padding: 15, alignItems: 'center', marginTop: 12, marginBottom: 30, borderWidth: 1, borderColor: '#C9A227' },
   buttonText: { color: '#FFFFFF', fontWeight: 'bold', fontSize: 16 },
 });
