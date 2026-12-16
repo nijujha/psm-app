@@ -99,7 +99,7 @@ export default function App() {
 )}
       {booting ? null : !me ? <Auth onDone={signedIn} onDemo={enterDemo} initial={authMode} /> : me.role === 'personal'
         ? <Personal me={me} refresh={refresh} onSignOut={signOut} />
-        :me.role === 'owner' ? <OwnerHome name={me.name} /> : <Business me={me} refresh={refresh} onSignOut={signOut} />}
+        :me.role === 'owner' ? <OwnerHome name={me.name} onOpenAdmin={() => setShowAdmin(true)} /> : <Business me={me} refresh={refresh} onSignOut={signOut} />}
     </SafeAreaView>
   );
 }
