@@ -16,6 +16,10 @@ jobs:
           distribution: temurin
           java-version: 17
       - run: npm install
+      - name: Make icon
+        run: |
+          pip install pillow
+          python3 -c "from PIL import Image,ImageDraw,ImageFont; im=Image.new('RGB',(1024,1024),'black'); d=ImageDraw.Draw(im); f=ImageFont.load_default(size=300); d.text((512,512),'PSM',fill='#FFD700',font=f,anchor='mm'); im.save('assets/icon.png')"
       - run: npx expo prebuild --platform android
       - name: Build APK
         run: |
