@@ -1,7 +1,5 @@
 name: Build APK
 on:
-  push:
-    branches: [ main ]
   workflow_dispatch:
 jobs:
   build:
@@ -17,8 +15,8 @@ jobs:
           java-version: 17
       - run: npm install
       - run: npx expo prebuild --platform android
-      - run: cd android && chmod +x gradlew && ./gradlew assembleRelease
+      - run: cd android && ./gradlew assembleRelease
       - uses: actions/upload-artifact@v4
         with:
-          name: app-release-apk
-          path: android/app/build/outputs/apk/release/app-release.apk
+          name: app-apk
+          path: android/app/build/outputs/apk/release/*.apk
