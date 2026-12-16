@@ -15,10 +15,8 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - run: npm install @capacitor/core @capacitor/cli @capacitor/android
-      - run: |
-          npx cap add android
-          npx cap sync android
+      - run: npm install
+      - run: npx expo prebuild --platform android
       - name: Build APK
         run: |
           cd android
