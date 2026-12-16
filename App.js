@@ -8,8 +8,8 @@ import { C, s, Btn, Field } from './src/ui';
 import Personal from './src/Personal';
 import Business from './src/Business';
 import { startDemo, exitDemo, isDemo } from './src/demo';
-import AdminPanel from './components/AdminPanel';
-
+import AdminPanel from './src/AdminPanel';
+import OwnerHome from './src/OwnerHome';
 export default function App() {
   const [me, setMe] = useState(null);
   const [booting, setBooting] = useState(true);
