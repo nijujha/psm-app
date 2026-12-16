@@ -18,7 +18,8 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - run: npm install
+       - run: npm install  @capacitor/core @capacitor/cli @capacitor/android
+   
 
     
   
