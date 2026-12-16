@@ -61,6 +61,15 @@ export default function App() {
           </View>
         </View>
         {me && <Text style={s.barLink}>{me.role === 'personal' ? (me.features.plan === 'plus' ? 'Plus' : 'Free') : me.org?.name}</Text>}
+          {me?.role === 'owner' && (
+  <TouchableOpacity
+    onPress={() => setShowAdmin(true)}
+    style={{ backgroundColor: '#0F1E3C', paddingHorizontal: 14, paddingVertical: 9, borderRadius: 12, marginLeft: 8, borderWidth: 1, borderColor: '#2563EB', shadowColor: '#000', shadowOpacity: 0.25, shadowRadius: 6, elevation: 4 }}>
+    <Text style={{ color: '#fff', fontWeight: 'bold', fontSize: 13 }}>
+      ⚙️ Admin Panel
+    </Text>
+  </TouchableOpacity>
+)}
       </View>
 <TouchableOpacity onPress={() => nav('VoiceChat')} style={{ backgroundColor: '#FFFFFF', borderRadius: 16, padding: 18, marginBottom: 12, elevation: 5 }}>
   <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#111' }}>🎙️ Voice Chat</Text>
