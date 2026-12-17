@@ -212,7 +212,7 @@ function ClientModal({ c, role, onClose }) {
           </View>
           <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 10 }}>
             <Switch value={!d.bot_paused} onValueChange={(v) => set('bot_paused', v ? 0 : 1)} />
-            <Text style={{ marginLeft: 8, color: C.ink, flex: 1 }}>Assistant replies automatically</Text>
+            <Text style={{ marginLeft: 8, color: '#fff', flex: 1 }}>Assistant replies automatically</Text>
           </View>
 
           <Text style={s.h2}>Schedule</Text>
@@ -410,11 +410,11 @@ function MoreTab({ me, refresh, onSignOut }) {
           <Text style={s.sub}>When someone asks a question under your post, the assistant answers there and can message them privately to continue. It skips praise and spam. Needs the Business plan.</Text>
           <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 6 }}>
             <Switch value={cm.on} onValueChange={(v) => saveCm({ ...cm, on: v })} />
-            <Text style={{ marginLeft: 8, color: C.ink, flex: 1 }}>Reply to comments on my posts</Text>
+            <Text style={{ marginLeft: 8, color: '#fff', flex: 1 }}>Reply to comments on my posts</Text>
           </View>
           <View style={{ flexDirection: 'row', alignItems: 'center' }}>
             <Switch value={cm.dm} disabled={!cm.on} onValueChange={(v) => saveCm({ ...cm, dm: v })} />
-            <Text style={{ marginLeft: 8, color: C.ink, flex: 1 }}>Also send a private message</Text>
+            <Text style={{ marginLeft: 8, color: '#fff', flex: 1 }}>Reply to DMs on my accounts</Text>
           </View>
         </>
       )}
