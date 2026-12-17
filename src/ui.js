@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Text, TextInput, TouchableOpacity, View, ScrollView, StyleSheet } from 'react-native';
 
-export const C = { ink: '#0F1E3C', mist: '#EEF2F7', paper: '#FFFFFF', gold: '#2563EB', line: '#D9E2EC', mute: '#64748B' };
+export const C = { ink: '#050507', mist: '#0B0B0F', paper: '#17171D', gold: '#3B82F6', line: '#26262F', mute: '#9CA3AF', red: '#F87171', green: '#34D399' };
 
 const cardShadow = {
   shadowColor: '#0F2D34',
