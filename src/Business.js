@@ -107,7 +107,7 @@ function ClientsTab({ me }) {
       <View style={{ flexDirection: 'row', paddingHorizontal: 12, paddingTop: 12, gap: 8 }}>
         {stats.map((st) => (
           <View key={st.label} style={{ flex: 1, backgroundColor: st.bg, borderRadius: 12, paddingVertical: 8, paddingHorizontal: 6, alignItems: 'center', borderWidth: 1, borderColor: C.line }}>
-            <Text style={{ fontSize: 16, fontWeight: '800', color: C.ink }}>{st.val}</Text>
+            <Text style={{ fontSize: 16, fontWeight: '800', color: '#fff' }}>{st.val}</Text>
             <Text style={{ fontSize: 10, fontWeight: '600', color: C.mute }} numberOfLines={1}>{st.label}</Text>
           </View>
         ))}
