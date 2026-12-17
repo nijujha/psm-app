@@ -26,12 +26,13 @@ export const s = StyleSheet.create({
   ghost: { backgroundColor: C.paper, borderWidth: 1.5, borderColor: C.line, shadowOpacity: 0.03, elevation: 1 },
   btnT: { color: '#fff', fontWeight: '700', fontSize: 15 },
   chip: { borderWidth: 1, borderColor: C.line, backgroundColor: C.paper, borderRadius: 20, paddingHorizontal: 14, paddingVertical: 8, marginRight: 8, marginVertical: 3 },
-  chipOn: { backgroundColor: C.ink, borderColor: C.ink },
-  chipT: { color: C.ink, fontWeight: '600', fontSize: 13, includeFontPadding: false },
+  chipOn: { backgroundColor: C.gold, borderColor: C.gold },
+  chipT: { color: '#fff', fontWeight: '600', fontSize: 13, includeFontPadding: false },
+  
   row: { flexDirection: 'row', alignItems: 'center', padding: 14, marginHorizontal: 12, marginBottom: 10, backgroundColor: C.paper, borderRadius: 14, borderWidth: 1, borderColor: C.line, ...cardShadow },
-  rowName: { fontSize: 16, fontWeight: '700', color: C.ink },
+  rowName: { fontSize: 16, fontWeight: '700', color: '#fff' },
   rowSub: { color: C.mute, marginTop: 3, fontSize: 13 },
-  badge: { color: C.ink, backgroundColor: '#FEF3C7', paddingHorizontal: 10, paddingVertical: 4, borderRadius: 12, overflow: 'hidden', fontWeight: '700', fontSize: 12 },
+  badge: { alignSelf: 'flex-start', color: '#fff', backgroundColor: '#26262F', paddingHorizontal: 8, paddingVertical: 3, borderRadius: 999, overflow: 'hidden', fontSize: 11, fontWeight: '700' },
   tabs: { flexDirection: 'row', backgroundColor: C.paper, borderBottomWidth: 1, borderBottomColor: C.line, ...cardShadow },
   tab: { flex: 1, paddingVertical: 13, alignItems: 'center', borderBottomWidth: 3, borderColor: 'transparent' },
   tabOn: { borderColor: C.gold },
@@ -39,7 +40,7 @@ export const s = StyleSheet.create({
 
 export const Btn = ({ t, onPress, ghost, style }) => (
   <TouchableOpacity activeOpacity={0.82} onPress={onPress} style={[s.btn, ghost && s.ghost, style]}>
-    <Text style={[s.btnT, ghost && { color: C.ink }]}>{t}</Text>
+          <Text style={[s.btnT, ghost && { color: '#fff' }]}>{title}</Text>
   </TouchableOpacity>
 );
 export const Chip = ({ t, on, onPress }) => (
